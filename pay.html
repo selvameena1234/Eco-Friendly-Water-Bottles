@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="pay.css">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container-md">
+            <a class="navbar-brand" href="">Ec Filter Bottles</a>
+            <a class="navbar-brand" href="home.html">Home</a>
+
+            <a class="navbar-brand" href="ourstory.html">Our Story</a>
+            <a class="navbar-brand" href="technology.html">Technology</a>
+            <a class="navbar-brand" href="index.html">Shop</a>
+            <a class="navbar-brand" href="faq.html">FAQ</a>
+            <a class="navbar-brand" href="contact.html">Contact</a>
+            <a class="navbar-brand" href="signin.html"><img src="sign in.png" alt="new"></a>
+            <a class="navbar-brand" href="shopcart.html"><img src="shop.png"></a>
+
+
+
+
+
+
+
+
+        </div>
+    </nav>
+    <br><br>
+
+    <section class="page-section payment-section">
+
+
+
+        <div class="payment-container">
+            <h2 class="section-title-payment">Payment Details</h2>
+
+            <div class="accordion-group">
+
+                <div class="accordion-item active">
+                    <div class="accordion-header">
+                        Credit/ Debit Card
+                        <span class="dropdown-icon">&#x2303;</span>
+                    </div>
+                    <div class="accordion-content open">
+                        <input type="text" placeholder="Card Number">
+                        <input type="text" placeholder="Cvv">
+                        <input type="text" placeholder="Expiry Date">
+                        <input type="text" placeholder="Name">
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <div class="accordion-header">
+                        UPI
+                        <span class="dropdown-icon">&#x2304;</span>
+                    </div>
+                    <div class="accordion-content">
+                        <div class="upi-logos">
+                            <img src="gpay.png" alt="Google Pay">
+                            <img src="amazon pay.png" alt="Amazon Pay">
+                            <img src="mastercard.png" alt="Mastercard">
+                            <img src="visa.svg" alt="Visa">
+                        </div>
+                    </div>
+                </div>
+
+                <label class="payment-option cod-option" for="cod">
+                    <input type="radio" id="cod" name="payment-method">
+                    Cash on Delivery
+                </label>
+
+                <button class="proceed-button"><a href="thank.html">Proceed to Buy</button>
+            </div>
+        </div>
+    </section>
+
+   
+    <style>
+
+
+    </style>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+    
+    const accordionHeaders = document.querySelectorAll('.accordion-header');
+
+    accordionHeaders.forEach(header => {
+        header.addEventListener('click', () => {
+            const currentItem = header.closest('.accordion-item');
+            const targetContent = header.nextElementSibling;
+
+            const isCurrentlyOpen = currentItem.classList.contains('active');
+
+            document.querySelectorAll('.accordion-item.active').forEach(item => {
+                if (item !== currentItem) {
+                    item.classList.remove('active');
+                    item.querySelector('.accordion-content').classList.remove('open');
+                }
+            });
+
+            if (isCurrentlyOpen) {
+                currentItem.classList.remove('active');
+                targetContent.classList.remove('open');
+            } else {
+                currentItem.classList.add('active');
+                targetContent.classList.add('open');
+            }
+        });
+    });
+    
+    const initialActiveContent = document.querySelector('.accordion-item.active .accordion-content');
+    if (initialActiveContent) {
+        initialActiveContent.classList.add('open');
+    }
+});
+    </script>
+    

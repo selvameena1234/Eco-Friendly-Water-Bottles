@@ -1,0 +1,147 @@
+.adlam-display-regular {
+  font-family: "ADLaM Display", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+
+
+.navbar-brand{
+    color:  #155FD0;
+    font-weight: bold;
+    gap:300px;
+    font-style : ADLaM Display;
+    font-size: 20px;
+    height: 70px;
+    padding: 20px;
+
+}
+a img{
+    width: 40px;
+}
+.image img{
+    margin-left: 100px;
+}
+.head{
+    background-color: whitesmoke;
+    font-size: 30px;
+color:#155FD0;
+font-family: adlam display;
+font-weight: bold;
+text-align: center;
+}
+.he{
+    color:#155FD0;
+    font-family: adlam display;
+    
+    margin-left: 70px;
+    font-size: 30px;
+}
+.list ul li{
+    margin-left: 70px;
+
+    color:black;
+    font-family: adlam display;
+    font-size: 20px;
+}
+.im1 b{
+    
+    font-size: 27px;
+    color:#155FD0;
+    margin-left: 80px;
+    font-family: adlam display;
+}
+.im1 p{
+    
+    font-size: 23px;
+    color:black;
+    margin-left: 80px;
+        font-weight: bold;
+
+}
+.grid1{
+    display: grid;
+    grid-template-columns: repeat(2,2fr);
+    gap:60px;
+}
+.grid2{
+    display: grid;
+    grid-template-columns: repeat(2,2fr);
+    gap:10px;
+}
+.txt2 strong{
+    font-size: 25px;
+    color:#155FD0;
+        font-weight: bold;
+
+    
+    
+}
+.txt2 p{
+    font-size: 24px;
+    color:black;
+    font-weight: bold;
+    
+}
+.grid2 img{
+    margin-left: 70px;
+}
+
+    .stats-section {
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+      text-align: center;
+      flex-wrap: wrap;
+    }
+
+    .stat-box {
+      width: 230px;
+      margin: 20px;
+    }
+
+    .stat-box img {
+      width: 60px;
+      height: 60px;
+      margin-bottom: 15px;
+      color: #0056d6;
+    }
+
+    .stat-text {
+      font-weight: 600;
+      color: #555;
+      font-size: 15px;
+      line-height: 1.4;
+    }
+       .over{
+      position: relative;
+    }
+    .ta{
+      position: absolute;
+      left:300px;
+      top:100px;
+      font-size: 25px;
+      color:white;
+      width: 80%;
+      margin:0;
+      font-family: adlam display;
+      font-weight: bold;
+      
+    }
+    .over img{
+      width: 1500px;
+      
+      height: 400px;
+    }
+    .tr{
+      width: 80%;
+      
+    }
+footer b{
+  margin-left: 550px;
+  font-style: bold;
+  color:black;
+  font-family: adlam display;
+  font-size: 20px;
+}

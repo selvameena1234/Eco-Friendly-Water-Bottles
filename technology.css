@@ -1,0 +1,128 @@
+.adlam-display-regular {
+  font-family: "ADLaM Display", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.navbar-brand{
+    color:  #155FD0;
+    font-weight: bold;
+    gap:300px;
+    font-style : ADLaM Display;
+    font-size: 20px;
+    height: 70px;
+    padding: 20px;
+
+}
+a img{
+    width: 40px;
+}
+.image1{
+    margin-left: 60px;
+}
+.head p{
+    margin-left: 600px;
+    color:#155FD0;
+    font-weight: bold;
+    font-size: 35px;
+    background-color: whitesmoke;
+}
+.text1 b{
+    margin-left: 200px;
+    font-size: 27px;
+    color:#155FD0;
+}
+.text1 p{
+    margin-left: 200px;
+    font-size:26px;
+    color:black;
+    font-weight: bold;
+}
+.grid1{
+    display: grid;
+    grid-template-columns: repeat(2,2fr);
+    gap:90px;
+}
+.per b{
+    color:#155FD0;
+    font-weight: bold;
+    font-size: 30px;
+    margin-left: 600px;
+    background-color: whitesmoke;
+}
+.para p{
+    margin-left: 200px;
+    color:black;
+    font-weight: bold;
+    font-size: 26px;
+    
+}
+.pic img{
+    margin-left: 200px;
+}
+.text2 b{
+    margin-left: 600px;
+    color:#155FD0;
+    background-color: whitesmoke;
+    font-size: 30px;
+    font-weight: bold;
+}
+.text2 p{
+    margin-left: 40px;
+    color:black;
+    font-weight: bold;
+    font-size: 27px;
+    
+}
+.text3 b{
+     margin-left: 40px;
+    color:#155FD0;
+    background-color: whitesmoke;
+    font-size: 30px;
+    font-weight: bold;
+}
+.text3 p{
+    margin-left: 40px;
+    color:black;
+    font-weight: bold;
+    font-size: 27px;
+}
+.grid2{
+    display: grid;
+    grid-template-columns: repeat(2,2fr);
+    gap:100px;
+}
+.pic2 img{
+    margin-left:200px;
+}
+    .over{
+      position: relative;
+    }
+    .ta{
+      position: absolute;
+      left:300px;
+      top:100px;
+      font-size: 25px;
+      color:white;
+      width: 80%;
+      margin:0;
+      font-family: adlam display;
+      font-weight: bold;
+      
+    }
+    .over img{
+      width: 1500px;
+      
+      height: 400px;
+    }
+    .tr{
+      width: 80%;
+      
+    }
+footer b{
+  margin-left: 550px;
+  font-style: bold;
+  color:black;
+  font-family: adlam display;
+  font-size: 20px;
+}

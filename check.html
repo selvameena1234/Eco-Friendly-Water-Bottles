@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="check.css">
+    
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container-md">
+            <a class="navbar-brand" href="">Ec Filter Bottles</a>
+            <a class="navbar-brand" href="home.html">Home</a>
+
+            <a class="navbar-brand" href="ourstory.html">Our Story</a>
+            <a class="navbar-brand" href="technology.html">Technology</a>
+            <a class="navbar-brand" href="index.html">Shop</a>
+            <a class="navbar-brand" href="faq.html">FAQ</a>
+            <a class="navbar-brand" href="contact.html">Contact</a>
+            <a class="navbar-brand" href="signin.html"><img src="sign in.png" alt="new"></a>
+            <a class="navbar-brand" href="shopcart.html"><img src="shop.png"></a>
+
+
+
+
+
+
+
+
+        </div>
+    </nav>
+    </body>
+    <br><br>
+    <h2 class="checkout-heading">Check Out</h2>
+
+            <div class="checkout-grid">
+                <div class="checkout-form-area">
+                    <form>
+                        <label for="full-name">Full Name</label>
+                        <input type="text" id="full-name" placeholder="Full Name" required>
+
+                        <label for="mobile-number">Mobile Number</label>
+                        <input type="tel" id="mobile-number" placeholder="Mobile Number" required>
+
+                        <label for="email">Email</label>
+                        <input type="email" id="email" placeholder="Email" required>
+
+                        <label for="address-1">Address 1</label>
+                        <input type="password" id="address-1" placeholder="Password" required>
+
+                        <label for="address-2">Address 2</label>
+                        <input type="password" id="address-2" placeholder="Retype Password" required>
+
+                        <div class="city-state-pincode">
+                            <div class="input-group">
+                                <label for="city">City</label>
+                                <input type="text" id="city" placeholder="City" required>
+                            </div>
+                            <div class="input-group">
+                                <label for="state">State</label>
+                                <input type="text" id="state" placeholder="State" required>
+                            </div>
+                            <div class="input-group">
+                                <label for="pincode">Pincode</label>
+                                <input type="text" id="pincode" placeholder="Pincode" required>
+                            </div>
+                        </div>
+
+                        <div class="terms-checkbox">
+                            <input type="checkbox" id="terms-conditions" required>
+                            <label for="terms-conditions">I have agree terms & conditions</label>
+                        </div>
+                    </form>
+                </div>
+
+                <div class="cart-summary-area">
+                    <h3>Review your cart</h3>
+                    
+                    <div class="cart-item">
+                        <img src="https://via.placeholder.com/60x60/cccccc/ffffff?text=Bottle" alt="Product thumbnail">
+                        <div class="item-details">
+                            <p class="item-name">Large Water Purifier Bottle (25oz / 75cl)</p>
+                            <p class="item-price">Rs. 4800</p>
+                        </div>
+                    </div>
+                    
+                    <hr class="cart-divider">
+
+                    <div class="billing-line">
+                        <span>Subtotal</span>
+                        <span class="amount">Rs. 4800</span>
+                    </div>
+                    <div class="billing-line">
+                        <span>Shipping</span>
+                        <span class="amount">Rs. 0.00</span>
+                    </div>
+                    <div class="billing-line">
+                        <span>Discount</span>
+                        <span class="amount">Rs. 0.00</span>
+                    </div>
+                    <div class="billing-line total">
+                        <span>Total</span>
+                        <span class="amount">Rs. 4800</span>
+                    </div>
+
+                    <button class="pay-now-button"><a href="pay.html">Pay Now</a> </button>
+                </div>
+            </div>
+        </div>
+    </section>
+    <br><br>
+  <br><br>
+<section class="over">
+  <img src="se.jpg" alt="new">
+  <table class="ta">
+  <tr class="tr">
+  <th >Quick Links</th><br>
+  
+  <th >Products</th>
+  <th>Customer Service</th>
+  <th>Policies</th>
+  </tr>
+  
+  <tr>
+    <td>Home</td>
+    <td>Water Bottle</td>
+    <td>Contact</td>
+    <td>Terms & Condition</td>
+  </tr>
+  <tr>
+    <td>Shop</td>
+    <td>Accessories</td>
+    <td>Account</td>
+    <td>Accessbility Statement</td>
+    
+  </tr>
+  <tr>
+    <td>Our Story</td>
+    <td></td>
+    <td>Cart</td>
+    <td>Refund & Return Policy</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td>Tracking Order</td>
+  </tr>
+  
+  
+  </table>
+  </section>
+  <footer>
+    
+  
+  
+  
+  <b>@2025 Ec Filter Bottles.All Rights Reserved.</b>
+  </footer>
+<script>
+let slideIndex = 0;
+showSlides()
+
+function showSlides() {
+  let i;
+  let slides = document.getElementsByClassName("mySlides");
+  let dots = document.getElementsByClassName("dot");
+  for (i = 0; i < slides.length; i++) {
+    slides[i].style.display = "none";  
+  }
+  slideIndex++;
+  if (slideIndex > slides.length) {slideIndex = 1}    
+  for (i = 0; i < dots.length; i++) {
+    dots[i].className = dots[i].className.replace(" active", "");
+  }
+  slides[slideIndex-1].style.display = "block";  
+  dots[slideIndex-1].className += " active";
+  setTimeout(showSlides, 2000); 
+}
+</script>
+<script>
+function activateSlideshows() {
+    const slideshowContainers = document.querySelectorAll('.slideshow-container');
+    
+    const slideDuration = 4000; 
+
+    
+    slideshowContainers.forEach(container => {
+        
+        const slides = container.querySelectorAll('.slideshow-slide');
+        let currentSlideIndex = 0;
+
+        if (slides.length > 1) {
+            
+            function showSlide(index) {
+                slides.forEach(slide => {
+                    slide.classList.remove('active-slide');
+                });
+                
+                slides[index].classList.add('active-slide');
+            }
+
+            function nextSlide() {
+                currentSlideIndex = (currentSlideIndex + 1) % slides.length;
+                showSlide(currentSlideIndex);
+            }
+
+            setInterval(nextSlide, slideDuration);
+        }
+    });
+}
+
+document.addEventListener('DOMContentLoaded', activateSlideshows);
+</script>
+</body>
+
+</html>

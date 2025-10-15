@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="thank.css">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container-md">
+            <a class="navbar-brand" href="">Ec Filter Bottles</a>
+            <a class="navbar-brand" href="home.html">Home</a>
+
+            <a class="navbar-brand" href="ourstory.html">Our Story</a>
+            <a class="navbar-brand" href="technology.html">Technology</a>
+            <a class="navbar-brand" href="index.html">Shop</a>
+            <a class="navbar-brand" href="faq.html">FAQ</a>
+            <a class="navbar-brand" href="contact.html">Contact</a>
+            <a class="navbar-brand" href="signin.html"><img src="sign in.png" alt="new"></a>
+            <a class="navbar-brand" href="shopcart.html"><img src="shop.png"></a>
+
+
+
+
+
+
+
+
+        </div>
+    </nav>
+    <br><br>
+    <hr class="section-divider">
+
+    <section class="page-section confirmation-section">
+        <div class="confirmation-container">
+             <div class="step-indicator completed">
+                <span class="step done">1</span>
+                <span class="step done">2</span>
+                <span class="step done">3</span>
+            </div>
+            
+            <div class="check-icon-container">
+                 <div class="checkmark">&#10003;</div>
+            </div>
+            
+            <h1>Thank you for your purchase</h1>
+            <p class="order-message">We've received your order will ship in 2 - 3 working days.</p>
+            <p class="order-number">Your order number #123456789</p>
+
+            <div class="confirmation-item-summary">
+                <img src="https://via.placeholder.com/60x60/cccccc/ffffff?text=Bottle" alt="Product thumbnail">
+                <div class="item-details">
+                    <p class="item-name">Large Water Purifier Bottle (25oz / 75cl)</p>
+                    <p class="item-price">Rs. 4800</p>
+                </div>
+            </div>
+            
+            <hr class="summary-divider">
+
+            <div class="total-line">
+                <span>Total</span>
+                <span class="amount">Rs. 4800</span>
+            </div>
+
+            <button class="back-to-home-button"><a href="home.html"> Back to Home</a></button>
+        </div>
+    </section>
+    
+    
+
+    
+
+<script>
+    document.addEventListener('DOMContentLoaded', () => {
+    // Select all accordion headers in the payment section
+    const accordionHeaders = document.querySelectorAll('.payment-section .accordion-header');
+
+    accordionHeaders.forEach(header => {
+        header.addEventListener('click', () => {
+            const currentItem = header.closest('.accordion-item');
+            const targetContent = header.nextElementSibling;
+
+            // Check if the clicked item is already active/open
+            const isCurrentlyOpen = currentItem.classList.contains('active');
+
+            // 1. Close all other active accordions
+            document.querySelectorAll('.payment-section .accordion-item.active').forEach(item => {
+                if (item !== currentItem) {
+                    item.classList.remove('active');
+                    item.querySelector('.accordion-content').classList.remove('open');
+                }
+            });
+
+            // 2. Toggle the state of the clicked item
+            if (isCurrentlyOpen) {
+                // If open, close it (hide content and remove active class)
+                currentItem.classList.remove('active');
+                targetContent.classList.remove('open');
+            } else {
+                // If closed, open it (show content and add active class)
+                currentItem.classList.add('active');
+                targetContent.classList.add('open');
+            }
+        });
+    });
+    
+    const initialActiveContent = document.querySelector('.payment-section .accordion-item.active .accordion-content');
+    if (initialActiveContent) {
+        initialActiveContent.classList.add('open');
+    }
+});
+</script>

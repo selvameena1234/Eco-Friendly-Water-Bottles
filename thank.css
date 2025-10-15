@@ -1,0 +1,509 @@
+.navbar-brand{
+    color:  #155FD0;
+    font-weight: bold;
+    gap:300px;
+    font-style : ADLaM Display;
+    font-size: 20px;
+    height: 70px;
+    padding: 20px;
+
+}
+a img{
+    width: 40px;
+}
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f8f8f8;
+}
+
+.page-section {
+    padding: 40px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.section-divider {
+    border: none;
+    height: 1px;
+    background-color: #e0e0e0;
+    margin: 3px 0;
+}
+
+/* --- SECTION 1: Product Listing Styles --- */
+.product-listing-section header {
+    margin-bottom: 40px;
+}
+.product-listing-section nav {
+    display: flex;
+    gap: 30px;
+}
+.nav-item {
+    font-size: 1.8em;
+    font-weight: bold;
+    color: #333;
+    padding: 5px 0;
+    cursor: pointer;
+}
+.nav-item.active {
+    color: #007bff;
+    border-bottom: 3px solid #007bff;
+}
+.product-grid-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+.product-card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+.image-with-badges {
+    position: relative;
+    margin-bottom: 15px;
+}
+.product-image {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+.product-title {
+    font-size: 1.1em;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 10px;
+    min-height: 50px;
+}
+.current-price {
+    color: #333;
+    font-weight: bold;
+    margin-right: 5px;
+}
+.old-price {
+    color: #888;
+    text-decoration: line-through;
+    font-size: 0.9em;
+}
+.stars {
+    color: gold;
+    font-size: 1.2em;
+    margin-bottom: 15px;
+}
+.add-to-cart {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 12px 25px;
+    font-size: 1em;
+    cursor: pointer;
+    width: 80%;
+}
+.badge {
+    position: absolute;
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-size: 0.8em;
+    font-weight: bold;
+    color: white;
+    background-color: #007bff;
+    top: 10px;
+    right: 10px;
+    z-index: 10;
+}
+.filters {
+    top: 70px; 
+    background-color: #ff8c00;
+}
+
+
+/* --- SECTION 2: Checkout Form Styles --- */
+.checkout-section {
+    padding-top: 60px;
+}
+.checkout-container {
+    max-width: 900px;
+    margin: 0 auto;
+    background-color: white;
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.05);
+}
+
+/* Step Indicator (Shared with Confirmation) */
+.step-indicator {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    margin-bottom: 30px;
+    position: relative;
+}
+.step-indicator::before {
+    content: '';
+    position: absolute;
+    top: 15px;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background: #ccc;
+    z-index: 0;
+}
+.step {
+    width: 30px;
+    height: 30px;
+    background-color: #ddd;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 0.9em;
+    z-index: 1;
+}
+.step.active {
+    background-color: #4CAF50; /* Green for active step 1 */
+}
+
+.section-title-checkout {
+    color: #007bff;
+    font-size: 2em;
+    margin-bottom: 30px;
+}
+.checkout-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 40px;
+}
+.checkout-form-area label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    font-weight: bold;
+    font-size: 0.9em;
+}
+.checkout-form-area input:not([type="checkbox"]) {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+.city-state-pincode {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 10px;
+}
+.terms-checkbox {
+    margin-top: 20px;
+    display: flex;
+    align-items: center;
+}
+.cart-summary-area h3 {
+    font-size: 1.2em;
+    margin-bottom: 20px;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 10px;
+}
+.cart-item {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    padding: 15px 0;
+}
+.billing-line {
+    display: flex;
+    justify-content: space-between;
+    padding: 5px 0;
+    font-size: 0.95em;
+}
+.billing-line.total {
+    font-weight: bold;
+    font-size: 1.1em;
+    margin-top: 10px;
+}
+.pay-now-button {
+    width: 100%;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 15px;
+    font-size: 1.1em;
+    margin-top: 20px;
+    cursor: pointer;
+}
+
+
+/* --- SECTION 3: Payment Details (Accordion) Styles --- */
+.payment-section {
+    display: flex;
+    justify-content: center;
+    padding: 60px 20px;
+}
+.payment-container {
+    width: 100%;
+    max-width: 500px;
+}
+.section-title-payment {
+    color: #007bff;
+    font-size: 1.8em;
+    font-weight: bold;
+    margin-bottom: 30px;
+    text-align: center;
+}
+.accordion-item {
+    margin-bottom: 20px;
+}
+.accordion-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+    border: 2px solid #333;
+    border-radius: 5px;
+    font-size: 1.1em;
+    font-weight: bold;
+    color: #333;
+    cursor: pointer;
+    background-color: white;
+}
+.accordion-item.active .accordion-header {
+    border-bottom: none; 
+    border-radius: 5px 5px 0 0;
+}
+.dropdown-icon {
+    font-size: 1.5em;
+    color: #333;
+    transition: transform 0.3s;
+}
+.accordion-item.active .dropdown-icon {
+    transform: rotate(180deg); 
+}
+.accordion-content {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.4s ease-in-out;
+    padding: 0 20px;
+    border: 2px solid #333;
+    border-top: none;
+    border-radius: 0 0 5px 5px;
+    background-color: #fff;
+}
+.accordion-content.open {
+    max-height: 500px; 
+    padding: 20px;
+}
+.accordion-content input[type="text"] {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    box-sizing: border-box;
+}
+.upi-logos {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+.upi-logos img {
+    border: 1px solid #ddd;
+    border-radius: 3px;
+    max-width: 23%;
+    height: auto;
+}
+.cod-option {
+    display: flex;
+    align-items: center;
+    padding: 15px 20px;
+    margin-top: 5px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1.1em;
+    color: #333;
+    background-color: white;
+    cursor: pointer;
+}
+.cod-option input[type="radio"] {
+    margin-right: 15px;
+}
+.proceed-button {
+    width: 100%;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 15px 20px;
+    font-size: 1.1em;
+    font-weight: bold;
+    margin-top: 10px;
+    cursor: pointer;
+}
+
+
+/* --- SECTION 4: Confirmation/Thank You Styles --- */
+.confirmation-section {
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    padding: 60px 20px;
+}
+.confirmation-container {
+    max-width: 500px;
+    width: 100%;
+    background-color: white;
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.05);
+}
+/* Adjust step indicator for confirmation view */
+.step-indicator.completed .step {
+    background-color: #4CAF50;
+}
+.check-icon-container {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+.checkmark {
+    font-size: 4em;
+    color: white;
+    background-color: #4CAF50;
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+}
+.confirmation-section h1 {
+    font-size: 2em;
+    margin-bottom: 10px;
+}
+.order-message {
+    color: #555;
+    margin-top: 30px;
+}
+.order-number {
+    font-weight: bold;
+    margin-bottom: 30px;
+}
+.confirmation-item-summary {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    padding: 20px 0;
+}
+.confirmation-item-summary img {
+    border: 1px solid #eee;
+}
+.confirmation-item-summary .item-details {
+    text-align: left;
+}
+.summary-divider {
+    border: 0;
+    border-top: 1px solid #eee;
+    margin: 15px 0;
+}
+.total-line {
+    display: flex;
+    justify-content: space-between;
+    padding: 5px 0;
+    font-weight: bold;
+    font-size: 1.2em;
+}
+.back-to-home-button {
+    background-color: white;
+    color: #333;
+    border: 1px solid #333;
+    border-radius: 5px;
+    padding: 15px 30px;
+    font-size: 1.1em;
+    margin-top: 30px;
+    cursor: pointer;
+}
+
+
+/* --- SECTION 5: Customer Reviews Styles --- */
+.reviews-section {
+    text-align: center;
+}
+
+.section-title-reviews {
+    color: #007bff;
+    font-size: 2.2em;
+    font-weight: bold;
+    margin-bottom: 40px;
+    text-align: left;
+}
+
+.reviews-grid-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.review-card {
+    background-color: white;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.customer-name {
+    font-size: 1.4em;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 10px;
+}
+.stars {
+    color: gold;
+    font-size: 1.2em;
+    margin-bottom: 20px;
+}
+.review-text {
+    color: #555;
+    line-height: 1.6;
+    font-size: 0.95em;
+    text-align: center;
+}
+
+
+/* --- Responsiveness --- */
+@media (max-width: 900px) {
+    .product-grid-container, .reviews-grid-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .checkout-grid {
+        grid-template-columns: 1fr; /* Stack form and summary */
+    }
+}
+
+@media (max-width: 768px) {
+    .product-grid-container, .reviews-grid-container {
+        grid-template-columns: 1fr;
+    }
+    .city-state-pincode {
+        grid-template-columns: 1fr;
+    }
+}
+.back-to-home-button a{
+    text-decoration: none;
+    color:black;
+    font-weight: bold;
+}
